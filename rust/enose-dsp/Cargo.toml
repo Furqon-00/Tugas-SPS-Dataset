@@ -1,0 +1,20 @@
+[package]
+name = "enose-dsp"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust digital signal processing library, CLI, and PyO3 bindings for E-Nose Signal Lab"
+
+[lib]
+name = "enose_dsp"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "enose-cli"
+path = "src/bin/enose-cli.rs"
+
+[features]
+default = []
+python = ["dep:pyo3"]
+
+[dependencies]
+pyo3 = { version = "0.24", features = ["extension-module"], optional = true }

@@ -1,0 +1,26 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# PyInstaller build artifacts (large binaries; rebuild via build_dashboard.ps1)
+build/
+dist/
+
+# Rust build artifacts & wheels
+rust/target/
+rust/enose-gui/qml/
+*.whl
+
+# Temporary screenshots / IDE files
+ebook/gui_pyside6_smoke.png
+ebook/dash_tab*.png
+ebook/exe_verify_*.png
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db

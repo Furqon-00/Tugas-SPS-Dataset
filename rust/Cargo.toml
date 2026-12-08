@@ -1,0 +1,4 @@
+[workspace]
+members = ["enose-dsp", "enose-gui"]
+default-members = ["enose-dsp"]
+resolver = "2"
